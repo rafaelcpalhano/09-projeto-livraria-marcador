@@ -1,0 +1,15 @@
+import styles from "./header.module.css"
+
+
+export default function index() {
+  return (
+    <header className={styles.header}>
+        <h1 className={styles.logo}>Livraria Marcador</h1>
+
+        <nav className={styles.nav}>
+            <a href="/livros">Livros</a>
+            <a href="/sacola">Sacola</a>
+        </nav>
+    </header>
+  );
+}
