@@ -9,16 +9,16 @@ import NotFound from "./pages/NotFound"
 function App() {
   return (
     <BrowserRouter>
-      <Layout>
         <Routes>
-          <Route path="/" element={<Navigate to={"/livros"} replace />} />
-          <Route path="/livros" element={<Books />} />
-          <Route path="/sacola" element={<Bag />} />
+          <Route element={<Layout />}>
+            <Route path="/" element={<Navigate to={"/livros"} replace />} />
+            <Route path="/livros" element={<Books />} />
+            <Route path="/sacola" element={<Bag />} />
 
-          <Route path="*" element={<NotFound />} />
+            <Route path="*" element={<NotFound />} />
+          </Route>
         </Routes>
 
-      </Layout>
     </BrowserRouter>
   )
 }
