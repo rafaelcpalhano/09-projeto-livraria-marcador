@@ -1,5 +1,4 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router';
-import './App.css';
 import Layout from './components/templates/Layout';
 
 import Books from "./pages/Books"
