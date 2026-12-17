@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 
-import BookCard from "../../components/molecules/BookCard/index"
 import BookList from "../../components/organisms/BookList";
 
 import { getBooks } from "../../services/api";
