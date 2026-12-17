@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 
 import BookList from "../../components/organisms/BookList";
+import StatusMessage from "../../components/atoms/StatusMessage";
 
 import { getBooks } from "../../services/api";
 
@@ -27,6 +28,12 @@ export default function Books() {
   return (
     <section>
       <h1>Livros</h1>
+
+      {
+        isLoading && <StatusMessage>
+          Carregando Livros...
+        </StatusMessage>
+      }
 
       {
         isLoading ? <p>Carregando Livros...</p>
