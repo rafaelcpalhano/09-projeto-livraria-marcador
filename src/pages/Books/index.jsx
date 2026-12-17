@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
-import styles from "./books.module.css";
 
 import { getBooks } from "../../services/api";
+
+import BookCard from "../../components/molecules/BookCard/index"
 
 export default function Books() {
   const [books, setBooks] = useState([]);
@@ -39,7 +40,7 @@ export default function Books() {
       <ul>
         {
           books.map((book) => (
-            <li key={book.id}>{book.title}</li>
+            <BookCard key={book.id} book={book} />
           ))
         }
       </ul>
